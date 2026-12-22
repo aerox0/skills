@@ -1,0 +1,4 @@
+interface:
+  display_name: "Perfect Architecture"
+  short_description: "Feature boundaries and explicit dependency injection"
+  default_prompt: "Use $perfect-architecture to design or review this feature with explicit dependencies, enforceable boundaries, and efficient data access."
