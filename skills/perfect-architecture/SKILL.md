@@ -5,4 +5,4 @@ description: Apply feature-first hexagonal architecture and explicit dependency 
 
 # Perfect Architecture
 
-Use feature-first hexagonal architecture with explicit dependency injection. Keep domain logic pure and enforce dependency boundaries through compiler or import checks. Verify that local pure helpers compile while adapter imports and direct host I/O both fail. Keep vendor-specific formats in adapters. Preserve atomic storage operations and efficient data access patterns. Avoid unnecessary abstractions.
+Use feature-first hexagonal architecture with explicit dependency injection. Organize around business capabilities so changes stay local. Keep domain logic pure and enforce dependency boundaries through compiler or import checks. Verify that local pure helpers compile while adapter imports and direct host I/O both fail in the actual project build. Keep vendor-specific formats in adapters. Preserve atomic storage operations and efficient data access patterns. Avoid unnecessary abstractions.
