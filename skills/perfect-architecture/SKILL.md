@@ -6,6 +6,7 @@ description: Design maintainable, modular and extensible applications. Apply whe
 # Perfect Architecture
 
 - Organize code by business feature. Colocate related logic, adapters and storage operations.
+- Group related files into feature directories as the project grows. Separate features when they have independent responsibilities or reasons to change.
 - Keep business rules independent of frameworks, storage and external integrations.
 - Pass dependencies explicitly.
 - Identify likely points of variation and isolate them behind interchangeable contracts. Adding another implementation should require minimal changes to existing code.
