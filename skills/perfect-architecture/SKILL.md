@@ -1,16 +1,16 @@
 ---
 name: perfect-architecture
-description: Apply feature-first hexagonal architecture and explicit dependency injection when designing an application, adding a feature or integration, refactoring coupled modules, or reviewing dependency boundaries. Use for decisions about where business rules, adapters, storage operations, and background work belong. Follow the project's language and conventions.
+description: Design maintainable, modular and extensible applications. Apply when creating projects, adding features or integrations, refactoring code, or making architectural decisions.
 ---
 
 # Perfect Architecture
 
-- Use feature-first hexagonal architecture with explicit dependency injection.
-- Organize by business capability across all layers. Colocate each feature's domain logic, use cases, and adapters.
-- Split features when they have independent business rules, lifecycles, or reasons to change. Avoid catch-all modules.
-- Depend on other features through their public contracts. Keep implementation details private.
-- Keep domain logic pure and enforce dependency boundaries through compiler or import checks. Verify that local pure helpers compile while adapter imports and direct host I/O both fail in the actual project build.
-- Keep vendor-specific formats in adapters.
-- Prefer established validation and serialization tools over handwritten utility wrappers when available.
-- Preserve atomic storage operations and efficient data access patterns.
-- Prefer direct, readable code. Avoid pass-through wrappers and abstractions that add no meaningful behavior or clarity.
+- Organize code by business feature. Colocate related logic, adapters and storage operations.
+- Keep business rules independent of frameworks, storage and external integrations.
+- Pass dependencies explicitly.
+- Identify likely points of variation and isolate them behind interchangeable contracts. Adding another implementation should require minimal changes to existing code.
+- Keep shared behavior in one place. Adapters should contain only implementation-specific behavior.
+- Keep implementation details private and expose clear public contracts.
+- Prefer established libraries over handwritten utilities.
+- Preserve atomic operations and efficient data access patterns.
+- Prefer direct, readable code. Avoid unnecessary layers, pass-through wrappers and premature abstractions.
