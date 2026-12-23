@@ -6,9 +6,11 @@ description: Apply feature-first hexagonal architecture and explicit dependency 
 # Perfect Architecture
 
 - Use feature-first hexagonal architecture with explicit dependency injection.
-- Organize by business capability across all layers. Colocate each feature's domain logic, use cases, and adapters. Share only genuinely cross-cutting infrastructure.
+- Organize by business capability across all layers. Colocate each feature's domain logic, use cases, and adapters.
+- Split features when they have independent business rules, lifecycles, or reasons to change. Avoid catch-all modules.
+- Depend on other features through their public contracts. Keep implementation details private.
 - Keep domain logic pure and enforce dependency boundaries through compiler or import checks. Verify that local pure helpers compile while adapter imports and direct host I/O both fail in the actual project build.
 - Keep vendor-specific formats in adapters.
 - Prefer established validation and serialization tools over handwritten utility wrappers when available.
 - Preserve atomic storage operations and efficient data access patterns.
-- Prefer direct, readable code. Extract abstractions only when they clarify intent, encapsulate meaningful behavior, or eliminate substantial duplication.
+- Prefer direct, readable code. Avoid pass-through wrappers and abstractions that add no meaningful behavior or clarity.
