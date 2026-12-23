@@ -8,7 +8,7 @@ description: Design maintainable, modular and extensible applications. Apply whe
 - Organize code into directories by business feature. Keep each feature's business logic, adapters, storage and tests together.
 - Give features with independent responsibilities or reasons to change their own directories. Group feature directories under a common parent when it helps navigation.
 - Keep business rules independent of frameworks, storage and external integrations.
-- Pass dependencies explicitly.
+- Pass dependencies explicitly. Prefer narrow, purpose-specific contracts over exposing broad application or infrastructure dependencies.
 - Identify likely points of variation and isolate them behind interchangeable contracts. Adding another implementation should require minimal changes to existing code.
 - Keep shared behavior in one place. Adapters should contain only implementation-specific behavior.
 - Keep implementation details private and expose clear public contracts.
