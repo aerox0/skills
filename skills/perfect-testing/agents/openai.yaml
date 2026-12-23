@@ -1,0 +1,4 @@
+interface:
+  display_name: "Perfect Testing"
+  short_description: "Behavioral tests that catch real regressions"
+  default_prompt: "Use $perfect-testing to review this feature and add focused tests for regressions the current suite would miss."
